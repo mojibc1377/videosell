@@ -1,103 +1,86 @@
+/* eslint-disable @typescript-eslint/no-unused-vars */
+
+import CategoryCard from "../components/CategoryCard";
+import PackageCard from "../components/PackageCard";
+import { categories, getFeaturedPackages } from "../lib/data";
 import Image from "next/image";
+import MotionCard from "../components/anim/MotionCard";
 
 export default function Home() {
-  return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
+  const featured = getFeaturedPackages();
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+  return (
+    <div className="mx-auto max-w-6xl px-4 pt-10 space-y-16">
+      <section className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+        <div>
+          <h1 className="text-3xl sm:text-4xl font-bold leading-tight">بای‌رامی — پلتفرم فروش پکیج‌های آموزشی</h1>
+          <p className="text-foreground/70 mt-3">آموزش‌های باکیفیت توسط معلمان، با دسترسی ساده، پرداخت امن و پیش‌نمایش رایگان.</p>
+          <div className="mt-5 flex items-center gap-3 text-sm">
+            <a href="#features" className="rounded-md bg-foreground text-background px-4 py-2">شروع یادگیری</a>
+            <a href="#featured" className="rounded-md border border-black/[.08] dark:border-white/[.12] px-4 py-2">مشاهده پکیج‌ها</a>
+          </div>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
+        <MotionCard>
+          <div className="relative w-full aspect-[4/3] rounded-xl overflow-hidden border border-black/[.08] dark:border-white/[.12] bg-black/5">
+            <Image src="/window.svg" alt="BayRami hero" fill className="object-contain p-8" />
+          </div>
+        </MotionCard>
+      </section>
+
+      <section id="features" className="grid grid-cols-1 md:grid-cols-3 gap-4">
+        {[
+          { title: "پیش‌نمایش ۲۰ ثانیه‌ای", desc: "قبل از خرید، بخش‌هایی از دوره را رایگان ببینید.", icon: "/globe.svg" },
+          { title: "پرداخت امن", desc: "با درگاه‌های معتبر، خریدی مطمئن داشته باشید.", icon: "/vercel.svg" },
+          { title: "دسته‌بندی‌های متنوع", desc: "از ریاضی تا فیزیک و شیمی؛ هرچه می‌خواهید.", icon: "/file.svg" },
+        ].map((f, i) => (
+          <MotionCard key={f.title} delay={i * 0.05}>
+            <div className="rounded-lg border border-subtle card border-black/[.08] dark:border-white/[.12] p-4 flex items-start gap-3">
+              <div className="relative w-10 h-10 shrink-0">
+                <Image src={f.icon} alt="" fill className="object-contain" />
+              </div>
+              <div>
+                <h3 className="font-semibold">{f.title}</h3>
+                <p className="text-sm text-foreground/70 mt-1">{f.desc}</p>
+              </div>
+            </div>
+          </MotionCard>
+        ))}
+      </section>
+
+      <section className="mb-12">
+        <div className="flex items-center justify-between mb-4">
+          <h2 className="text-xl font-semibold">دسته‌بندی‌ها</h2>
+        </div>
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+          {categories.map((c) => (
+            <CategoryCard key={c.id} category={c} />
+          ))}
+        </div>
+      </section>
+
+      <section id="featured">
+        <div className="flex items-center justify-between mb-4">
+          <h2 className="text-xl font-semibold">پکیج‌های ویژه</h2>
+        </div>
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+          {featured.map((p, i) => (
+            <PackageCard key={p.id} pkg={p} />
+          ))}
+        </div>
+      </section>
+
+      <section className="space-y-4">
+        <h2 className="text-xl font-semibold">نظرات کاربران</h2>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+          {["بسیار مفید و کاربردی بود.", "استاد تسلط عالی داشت.", "پشتیبانی سریع و حرفه‌ای."].map((t, i) => (
+            <MotionCard key={i} delay={i * 0.05}>
+              <div className="rounded-lg border border-black/[.08] dark:border-white/[.12] p-4 text-sm text-foreground/80">
+                {t}
+              </div>
+            </MotionCard>
+          ))}
+        </div>
+      </section>
     </div>
   );
 }
