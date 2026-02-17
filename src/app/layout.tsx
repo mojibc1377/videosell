@@ -17,8 +17,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "BayRami | فروش پکیج‌های ویدیویی آموزشی",
-  description: "پلتفرم فروش پکیج‌های ویدیویی آموزشی برای معلمان - بای‌رامی",
+  title: "سفیران مهارت | فروش پکیج‌های ویدیویی آموزشی",
+  description: "پلتفرم فروش پکیج‌های ویدیویی آموزشی برای معلمان - سفیران مهارت",
 };
 
 export default function RootLayout({

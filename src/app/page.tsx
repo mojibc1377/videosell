@@ -13,7 +13,7 @@ export default function Home() {
     <div className="mx-auto max-w-6xl px-4 pt-10 space-y-16">
       <section className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
         <div>
-          <h1 className="text-3xl sm:text-4xl font-bold leading-tight">بای‌رامی — پلتفرم فروش پکیج‌های آموزشی</h1>
+          <h1 className="text-3xl sm:text-4xl font-bold leading-tight">سفیران مهارت — پلتفرم فروش پکیج‌های آموزشی</h1>
           <p className="text-foreground/70 mt-3">آموزش‌های باکیفیت توسط معلمان، با دسترسی ساده، پرداخت امن و پیش‌نمایش رایگان.</p>
           <div className="mt-5 flex items-center gap-3 text-sm">
             <a href="#features" className="rounded-md bg-foreground text-background px-4 py-2">شروع یادگیری</a>

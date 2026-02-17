@@ -4,6 +4,7 @@ import { usePathname } from "next/navigation";
 import ThemeToggle from "./ThemeToggle";
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
+import Image from "next/image";
 
 const links = [
   { href: "/", label: "خانه" },
@@ -35,8 +36,13 @@ export default function NavBar() {
           </button>
           <div className="flex items-center gap-3">
             <Link href="/" className="flex items-center gap-2 text-lg font-semibold">
-              <span className="inline-block w-2 h-2 rounded-full btn-accent" />
-              <span>BayRami</span>
+              <Image
+              src={"/faraja-TarhPro.ir.png"}
+              width={35}
+              height={35}
+              alt="logo"
+              />
+              <span>سفیران مهارت</span>
             </Link>
           </div>
           <nav className="hidden md:flex items-center gap-5 text-sm">

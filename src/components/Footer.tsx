@@ -5,7 +5,7 @@ export default function Footer() {
     <footer className="mt-10 border-t border-subtle bg-background/60">
       <div className="mx-auto max-w-6xl px-4 py-10 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
         <div>
-          <div className="text-lg font-semibold">BayRami</div>
+          <div className="text-lg font-semibold">سفیران مهارت</div>
           <p className="text-sm text-muted mt-2">یادگیری راحت، پیشرفت سریع. پکیج‌های آموزشی باکیفیت برای همه.</p>
         </div>
         <div>

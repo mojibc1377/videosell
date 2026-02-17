@@ -12,7 +12,7 @@ export default function LoginPage() {
           </div>
         </div>
         <div className="card p-6">
-          <h1 className="text-2xl font-bold">ورود به بای‌رامی</h1>
+          <h1 className="text-2xl font-bold">ورود به سفیران مهارت</h1>
           <p className="text-muted text-sm mt-1">به حساب کاربری خود وارد شوید.</p>
           <form className="mt-5 space-y-3">
             <div>
