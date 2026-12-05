@@ -41,7 +41,7 @@ export default function Footer() {
       </div>
       <div className="border-t border-subtle">
         <div className="mx-auto max-w-6xl px-4 py-6 text-xs text-muted flex items-center justify-between">
-          <p>© {new Date().getFullYear()} BayRami. همه حقوق محفوظ است.</p>
+          <p>© {new Date().getFullYear()} معاونت آموزش . همه حقوق محفوظ است.</p>
           <p>ساخته‌شده با عشق برای آموزش</p>
         </div>
       </div>
