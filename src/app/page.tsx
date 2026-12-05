@@ -21,8 +21,8 @@ export default function Home() {
           </div>
         </div>
         <MotionCard>
-          <div className="relative w-full aspect-[4/3] rounded-xl overflow-hidden border border-black/[.08] dark:border-white/[.12] bg-black/5">
-            <Image src="/window.svg" alt="BayRami hero" fill className="object-contain p-8" />
+          <div className="relative aspect-[4/3] rounded-xl overflow-hidden border border-black/[.08] dark:border-white/[.12] bg-black/5">
+            <Image src="/window.jpeg" alt="BayRami hero" fill className="object-cover rounded-2xl" />
           </div>
         </MotionCard>
       </section>

@@ -17,7 +17,7 @@ export default function PackageCard({ pkg }: { pkg: Package }) {
       >
         {pkg.thumbnail ? (
           <div className="relative w-full aspect-video bg-black/5">
-            <Image src={pkg.thumbnail} alt={pkg.title} fill sizes="(max-width: 768px) 100vw, 33vw" className="object-contain p-4" />
+            <Image src={pkg.thumbnail} alt={pkg.title} fill sizes="(max-width: 768px) 100vw, 33vw" className="object-cover rounded-2xl p-4" />
           </div>
         ) : null}
         <div className="p-4">

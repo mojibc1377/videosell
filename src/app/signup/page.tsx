@@ -8,7 +8,7 @@ export default function SignupPage() {
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
         <div className="hidden md:block">
           <div className="card h-full overflow-hidden flex items-center justify-center">
-            <img src="/globe.svg" alt="ثبت‌نام" className="w-full h-full object-contain p-10" />
+            <img src="/window.jpeg" alt="ثبت‌نام" className="w-full h-full object-contain p-10" />
           </div>
         </div>
         <div className="card p-6">

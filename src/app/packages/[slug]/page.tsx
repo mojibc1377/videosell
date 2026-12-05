@@ -29,7 +29,7 @@ export default async function PackageDetailPage({ params }: { params: Promise<{ 
         <div>
           {pkg.thumbnail ? (
             <div className="relative w-full aspect-video rounded-lg overflow-hidden border border-black/[.08] dark:border-white/[.12]">
-              <Image src={pkg.thumbnail} alt={pkg.title} fill sizes="(max-width: 768px) 100vw, 50vw" className="object-contain bg-black/5" />
+              <Image src={pkg.thumbnail} alt={pkg.title} fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover bg-black/5" />
             </div>
           ) : null}
           {pkg.previewVideoUrl ? (
